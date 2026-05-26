@@ -1,0 +1,12 @@
+﻿data/raw/
+data/processed/
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
+models/*.pkl
+.env
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
